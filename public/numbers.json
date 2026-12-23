@@ -1,7 +1,7 @@
 {
   "source": "https://t.me/grz124/451",
   "source_type": "telegram_bot_api",
-  "updated_at": "2026-12-23T05:52:12.002798+00:00",
+  "updated_at": "2026-12-23T13:37:27.514265+00:00",
   "count": 63,
   "items": [
     {
@@ -18,7 +18,7 @@
     },
     {
       "number": "О005КТ124",
-      "price": 235000,
+      "price": 245000,
       "category": "Первая сотня",
       "status": "available"
     },
@@ -366,7 +366,7 @@
     },
     {
       "number": "ОВ 0600 24",
-      "price": 110000,
+      "price": 120000,
       "category": "Прицеп",
       "status": "available"
     },
