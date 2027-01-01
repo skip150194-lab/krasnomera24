@@ -1,8 +1,8 @@
 {
   "source": "https://t.me/grz124/451",
   "source_type": "telegram_bot_api",
-  "updated_at": "2027-01-01T08:08:41.864905+00:00",
-  "count": 63,
+  "updated_at": "2027-01-01T16:36:16.060413+00:00",
+  "count": 65,
   "items": [
     {
       "number": "А002НК124",
@@ -91,6 +91,18 @@
     {
       "number": "Н555ОМ124",
       "price": 280000,
+      "category": "Одинаковые цифры",
+      "status": "available"
+    },
+    {
+      "number": "Р666КХ24",
+      "price": 330000,
+      "category": "Одинаковые цифры",
+      "status": "available"
+    },
+    {
+      "number": "Т666НХ24",
+      "price": 350000,
       "category": "Одинаковые цифры",
       "status": "available"
     },
